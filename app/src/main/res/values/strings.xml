@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ethiopian Date</string>
+    <string name="tile_label">Ethiopian date</string>
+    <string name="complication_label">Ethiopian date</string>
+    <string name="help">Add the Ethiopian date tile by swiping on your watch face, then edit tiles. For the complication, long-press your watch face, tap a complication slot and pick Ethiopian date.</string>
+</resources>
